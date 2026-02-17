@@ -21,17 +21,32 @@
 
 カラー版PDF(正常に表示されない場合はダウンロードしてご覧ください)
 
-* [[演習環境への移動(Move to an exercise environment)|https://github.com/nibb-gitc/gitc2025sep-rnaseq/blob/main/documents/%E6%BC%94%E7%BF%92%E7%92%B0%E5%A2%83%E3%81%B8%E3%81%AE%E7%A7%BB%E5%8B%95.pdf]]
-* 0. [[Introduction|https://github.com/nibb-gitc/gitc2025sep-rnaseq/blob/main/textbook/0_GITC2025Sep-overview_HO.pdf]]
-* 1. [[NGS 基本フォーマットとツール (NGS Basic Formats and Tools, reviewing the last lecture + supplement)|https://github.com/nibb-gitc/gitc2025sep-rnaseq/blob/main/textbook/1_NGS_advanced_202509.pdf]]
-* 2. [[NGS 基本ツール：IGV (NGS basic tools: IGV)|https://github.com/nibb-gitc/gitc2025sep-rnaseq/blob/main/textbook/2_NGS%E5%8F%AF%E8%A6%96%E5%8C%96%E3%83%84%E3%83%BC%E3%83%ABIGV.pdf]]
-* 3. [[RNA-seq の解析パイプライン：基礎 (RNA-seq analysis pipeline: Basics)|https://github.com/nibb-gitc/gitc2025sep-rnaseq/blob/main/textbook/3_GITC2025Sep-RNAseqPLbasic_HO.pdf]]
-* 4. [[RNA-seq：トランスクリプトベース (RNA-seq analysis pipeline: Transcript-based)|https://github.com/nibb-gitc/gitc2025sep-rnaseq/blob/main/textbook/4_GITC2025Sep-RNAseqTranscriptBased_HO.pdf]]
-* 5. [[RNA-seq：ゲノムベース (RNA-seq analysis pipeline: Genome-based)|https://github.com/nibb-gitc/gitc2025sep-rnaseq/blob/main/textbook/5_RNA-Seq%20genome%20base.pdf]]
-* 6. [RNA-seq：_de novo_ & single cell (RNA-seq analysis pipeline: _de novo_)](https://github.com/nibb-gitc/gitc2025sep-rnaseq/blob/main/textbook/6_GITC2025Mar-RNAseqDeNovo_HO.pdf)
-* 7. [[多変量解析 (Multivariate analysis)|https://github.com/nibb-gitc/gitc2025sep-rnaseq/blob/main/textbook/7_%E5%A4%9A%E5%A4%89%E9%87%8F%E8%A7%A3%E6%9E%90_2025_2nd_RNA-seq%E5%85%A5%E9%96%80_handout.pdf]]
-    * data/MS/dataset の Sato_A_thaliana-P_syringae_arvRpt2_6h_expRatio_small.docx を [[こちら|https://github.com/nibb-gitc/gitc2025sep-rnaseq/blob/main/textbook/Sato_A_thaliana-P_syringae_arvRpt2_6h_expRatio_small.txt]] に置き換えてください。
-* 8. [[Gene Ontology 解析|https://github.com/nibb-gitc/gitc2025sep-rnaseq/blob/main/textbook/8_GO%E8%A7%A3%E6%9E%90.pdf]]
+
+### プログラム
+
+* 1. [概論]()
+* 2. [いきなり実践〜納豆菌のゲノム解析]()
+
+**アセンブル**
+* 3. [k-mer解析とゲノムサイズ推定]()
+* 4. [ゲノムのアセンブル]()
+
+**アノテーション**
+* 5. [遺伝子予測]()
+* 6. [機能アノテーション]()
+* 7. [Gene Ontology]()
+
+**ゲノム情報の可視化**
+* 8. [ゲノムブラウザ概論]()
+* 9. [IGVとデータフォーマット]()
+* 10. [その他の可視化手法]()
+
+**比較ゲノム解析**
+* 11. [相同遺伝子とオーソログ解析]()
+* 12. [配列比較と分子進化]()
+* 13. [シンテニー解析]()
+
+**実践演習**
 
 
 #### 講義資料、サンプルデータおよびZoomでの講義動画についての注意事項
