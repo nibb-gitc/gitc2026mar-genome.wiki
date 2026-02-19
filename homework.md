@@ -48,7 +48,7 @@ man
 
 * 参考資料
     + [バイオインフォマティクスデータフォーマット（コーステキスト）](https://github.com/nibb-unix/gitc202602-unix/blob/main/textbook/4_format.pdf)
-    + [バイオインフォマティクス基本ツール（コーステキスト）](https://github.com/nibb-unix/gitc202602-unix/blob/main/textbook/5_NGS.pdf)
+    + [バイオインフォマティクス基本ツール（コーステキスト）](https://github.com/nibb-unix/gitc202602-unix/blob/main/textbook/5.1_%E5%9F%BA%E6%9C%AC%E3%83%84%E3%83%BC%E3%83%AB.pdf)
 
 2. RNA-seq解析ソフトウェア「bowtie2」と「samtools」はそれぞれ何の目的で使われるものか、上記のコーステキストと併せて下記の公式マニュアルも参照して理解しておくこと
 * [bowtie2](https://bowtie-bio.sourceforge.net/bowtie2/manual.shtml)
