@@ -44,7 +44,7 @@ man
 ## NGS基本フォーマット・基本ツールに関する宿題
 
 1. 以下の問題資料中で空欄となっているデータフォーマット名を埋めて完成させよ
-* [問題資料](https://github.com/nibb-gitc/gitc2025sep-rnaseq/blob/main/documents/homework_ngsE.pdf)
+* [問題資料](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/documents/homework_ngsE.pdf)
 
 * 参考資料
     + [バイオインフォマティクスデータフォーマット（コーステキスト）](https://github.com/nibb-unix/gitc202602-unix/blob/main/textbook/4_format.pdf)
@@ -54,11 +54,6 @@ man
 * [bowtie2](https://bowtie-bio.sourceforge.net/bowtie2/manual.shtml)
 * [samtools](https://www.htslib.org/doc/samtools.html)
 
-## IGV に関する宿題
-
-IGV (NGSデータ可視化ソフトウェア)実習は自身で用意しているパソコンを使って行います。
-
-* 用意したパソコンにIGVをインストールし、起動を確認してください。詳細は、[[セットアップのページ|setup]] を参照のこと。
 
 ## Rに関する宿題
 
