@@ -1,6 +1,6 @@
 ## 講義前日まで
 * [[宿題|homework]] 
-* [[サンプルデータ|https://www.nibb.ac.jp/gitc/dataset/gitc202508.html]]
+* [[サンプルデータ|]]
 
 ## 講義について
 * [[日程|Program]]
