@@ -10,7 +10,7 @@ XX:XX-XX:XX | ゲノムのアセンブル [重信]
 XX:XX-XX:XX | 遺伝子予測 [重信]
 XX:XX-XX:XX | （休憩）
 XX:XX-XX:XX | 機能アノテーション [内山]
-XX:XX-XX:XX | Gene Ontology [内山]
+XX:XX-18:30 | Gene Ontology [内山]
 
 
 3月5日(木)| |
