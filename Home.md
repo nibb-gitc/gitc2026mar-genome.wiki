@@ -86,11 +86,6 @@
 ### インフォマティクス入門
 * [NIBB GITC 2026年02月 インフォマティクス入門](https://github.com/nibb-unix/gitc202602-unix/wiki)
 
-**UNIX 環境の構築に関する資料**
-* [Mac UNIX環境構築ガイド](https://github.com/nibb-gitc/gitc2025sep-rnaseq/blob/main/documents/terminal.pdf)
-* [Windows11 UNIX環境構築ガイド](https://github.com/nibb-gitc/gitc2025sep-rnaseq/blob/main/documents/WSL_win11.pdf)
-* [Windows10 UNIX環境構築ガイド](https://github.com/nibb-gitc/gitc2025sep-rnaseq/blob/main/documents/WSL_win10.pdf)
-
 ### Web links
 
 **計算科学研究センター**
