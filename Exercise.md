@@ -11,6 +11,13 @@
 
 ## アセンブル
 
+ゲノムアセンブル
+
 * [[ex301]] -- 小規模のアセンブル (cap3)
-* [[ex302]] -- HiFi long reads のアセンブル (hifiasm)
+* [[ex302]] -- HiFi long reads のアセンブル (hifiasm) カンジダ
 * [[ex303]] -- HiFi long reads のアセンブル (hifiasm) 納豆菌
+
+アセンブルの評価
+
+* [[ex304]] -- N50/NG50の計算
+* [[ex305]] -- BUSCO [[ex302]] のアセンブル評価
