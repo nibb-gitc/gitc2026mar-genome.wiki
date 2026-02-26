@@ -13,3 +13,4 @@
 
 * [[ex301]] -- 小規模のアセンブル (cap3)
 * [[ex302]] -- HiFi long reads のアセンブル (hifiasm)
+* [[ex303]] -- HiFi long reads のアセンブル (hifiasm) 納豆菌
