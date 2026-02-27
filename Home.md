@@ -45,8 +45,6 @@
 **実践演習**
 * [[Exercise|Exercise]]
 
-### サンプルデータ
-* [sample_data](https://www.nibb.ac.jp/gitc/dataset/gitc202508.html)
 
 ### 注意事項 (著作権・免責事項)
 
