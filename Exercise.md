@@ -42,7 +42,6 @@
 * [[ex602]] -- IGVによる可視化（特別編SARS-CoV-2）
 * [[ex603]] -- IGVによる可視化 batch処理
 * [[ex604]] -- IGVによる可視化 メチル化callingデータの可視化
-
 * [[ex605]] JBrowse
 
 ## 比較ゲノム
