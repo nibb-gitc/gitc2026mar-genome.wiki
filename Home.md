@@ -43,7 +43,7 @@
     3. [シンテニー解析]()
 
 **実践演習**
-* [Exercise]()
+* [[Exercise|Exercise]]
 
 ### サンプルデータ
 * [sample_data](https://www.nibb.ac.jp/gitc/dataset/gitc202508.html)
