@@ -32,9 +32,8 @@
     1. [k-mer解析とゲノムサイズ推定]
     2. [ゲノムのアセンブル]
 3. **アノテーション**
-    1. [遺伝子予測]
-    2. [機能アノテーション]
-    3. [Gene Ontology]
+    1. [遺伝子予測 機能アノテーション](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/textbook/3-1_homology.pdf)
+    2. [Gene Ontology](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/textbook/3-2_GO.pdf)
 4. **ゲノム情報の可視化**
     1. [ゲノムブラウザ概論]
     2. [IGVとデータフォーマット](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/textbook/4-2_IGVとデータフォーマット.pdf)
