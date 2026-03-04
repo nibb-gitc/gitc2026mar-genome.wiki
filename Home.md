@@ -31,6 +31,7 @@
 2. **アセンブル**
     1. [k-mer解析とゲノムサイズ推定](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/textbook/2-1_GITC2026Mar_kmer_HO.pdf)
     2. [ゲノムのアセンブル](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/textbook/2-2_GITC2026Mar_assembly_HO.pdf)
+    3. [遺伝子予測]
 3. **アノテーション**
     1. [遺伝子予測 機能アノテーション](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/textbook/3-1_homology.pdf)
     2. [Gene Ontology](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/textbook/3-2_GO.pdf)
