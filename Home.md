@@ -34,10 +34,11 @@
     3. [遺伝子予測](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/textbook/2-3_GITC2026Mar_annot_gene_pred_HO.pdf)
 3. **アノテーション**
     1. [遺伝子予測 機能アノテーション](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/textbook/3-1_homology.pdf)
+    2. [Gene Ontology](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/textbook/3-2_GO.pdf)
         * gitc/data/IU/3_go に以下のファイルを置いてください。
             * [goslim_generic.obo](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/goslim_generic.obo)
             * [lth.emapper.annotations](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/lth.emapper.annotations)
-    2. [Gene Ontology](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/textbook/3-2_GO.pdf)
+
 4. **ゲノム情報の可視化**
     1. [ゲノムブラウザ概論]
     2. [IGVとデータフォーマット](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/textbook/4-2_IGVとデータフォーマット.pdf)
