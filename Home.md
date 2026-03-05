@@ -40,7 +40,7 @@
             * [lth.emapper.annotations](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/lth.emapper.annotations)
 
 4. **ゲノム情報の可視化**
-    1. [ゲノムブラウザ概論]
+    1. [ゲノムブラウザ概論](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/textbook/4-1_GITC2026Mar_Visualize_HO.pdf)
     2. [IGVとデータフォーマット](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/textbook/4-2_IGVとデータフォーマット.pdf)
     3. [その他の可視化手法]
 5. **比較ゲノム解析**
