@@ -44,7 +44,7 @@
     2. [IGVとデータフォーマット](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/textbook/4-2_IGVとデータフォーマット.pdf)
     3. [その他の可視化手法]
 5. **比較ゲノム解析**
-    1. [比較ゲノム]()
+    1. [比較ゲノム](https://github.com/nibb-gitc/gitc2026mar-genome/blob/main/textbook/5-1_GITC2026Mar_CompGenom_HO.pdf)
 
 **実践演習**
 * [[Exercise|Exercise]]
